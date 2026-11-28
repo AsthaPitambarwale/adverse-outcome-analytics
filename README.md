@@ -131,6 +131,4 @@ The case study includes descriptive statistics, proportions, visual exploration,
 - If appropriate data and clinical governance are available, develop and externally validate a predictive model as a separate project.
 
 ## Author
-
-**Your Name**  
 Astha Pitambarwale
